@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-um-agente-so — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-um-agente-so/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-um-agente-so</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Um Agente Só</h1>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p><a href="capa/capa.png">![Um Agente Só</a>](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/)</p>
+<h2>O que é</h2>
+<p>Um Agente Só é um kit aberto para quem usa o Claude Code (ou o Codex) e foi criando um agente para cada tarefa: uma pasta para vendas, outra para suporte, outra para conteúdo, cada uma com as suas regras e a sua memória. A própria Anthropic passou a recomendar o contrário: <strong>um agente geral e muitas skills</strong>. O modelo é o processador, o agente é o sistema operacional e as skills são os aplicativos; para fazer algo novo você instala um app, não compra outro computador. O kit mostra quantos "agentes" você já criou, quais regras se repetem entre eles, de que tipo são as suas skills e testa, às cegas, se uma skill ainda ajuda ou se o modelo novo já faz melhor sem ela.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/</strong></p>
+<p>🎬 Vídeo: <a href="https://www.youtube.com/watch?v=s2ve490BUl8">Assistir no YouTube</a></p>
+<h2>Comece sem instalar nada à mão</h2>
+<p>Abra o Claude Code ou o Codex e cole:</p>
+<pre>
+Leia o kit &quot;Um Agente Só&quot; em https://github.com/linnoff88-dev/arckhe-um-agente-so (README, prompts/ e modelos/).
+Quero trabalhar com UM agente principal e muitas skills, em vez de uma pasta de agente por tarefa.
+1. Baixe o kit e rode o mapa.py sobre as minhas pastas de projetos (ele só lê). Me diga em linguagem
+   simples: quantas pastas de agente (CLAUDE.md/AGENTS.md) eu tenho, quantas skills e de que tipo,
+   quais descrições estão curtas demais e quais regras se repetem em várias pastas.
+2. Siga prompts/juntar-agentes.txt: agrupe os agentes por assunto e proponha as skills que ficam no
+   lugar deles, e as regras repetidas que viram UMA linha no CLAUDE.md principal.
+3. Não apague, não mova e não edite nada. Só me mostre o plano e espere o meu sim.
+4. Se eu quiser o teste às cegas (ab.py), me pergunte antes qual tarefa testar: ele usa duas
+   respostas da minha assinatura do Claude.
+</pre>
+<p>Não há versão online: o mapa precisa olhar as pastas do seu computador. Para baixar os arquivos: <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/archive/refs/heads/main.zip">ZIP do kit</a>.</p>
+<h2>As 4 ideias, em ordem</h2>
+<p>1. <strong>Menos agentes.</strong> Cada pasta de agente precisa ser treinada e mantida. Junte o trabalho num agente principal.</p>
+<p>2. <strong>Mais skills.</strong> Skill é uma pasta com um <code>SKILL.md</code>. O nome e a descrição no topo decidem se o Claude abre a skill; escreva a descrição dizendo QUANDO usar.</p>
+<p>3. <strong>Skill nasce do trabalho.</strong> Faça a tarefa uma vez com o Claude, corrija como corrigiria um estagiário e peça para virar skill (<code>prompts/faca-uma-vez.txt</code>). Skill não precisa ser lista de passos: pode ser um banco de dados, um material de marca ou uma frase.</p>
+<p>4. <strong>Teste sem skills de tempos em tempos.</strong> A equipe do Claude Code tirou mais de 80% do prompt de sistema nos modelos novos sem perder qualidade. Instrução antiga pode segurar o modelo novo. <code>ab.py</code> mostra se a sua skill ainda ganha.</p>
+<h2>Os 6 níveis para dar skills ao seu agente</h2>
+<p>Você explica a mesma coisa para a IA toda semana? O agente já é inteligente; o que falta é o seu jeito de trabalhar.</p>
+<table>
+<tr><th>nível</th><th>o que fazer</th><th>arquivo do kit</th></tr>
+<tr><th>1</th><th>Peça ao Claude para escrever a skill com o skill-creator (a skill oficial da Anthropic), anexando 2 ou 3 exemplos seus. Ponha nas instruções gerais: &quot;sempre use o skill-creator quando eu pedir uma skill&quot;. Se ela não estiver instalada, peça ao Claude para instalá-la do repositório oficial de skills da Anthropic (github.com/anthropics/skills).</th><th>[`prompts/nivel1-peca-ao-claude.txt`](prompts/nivel1-peca-ao-claude.txt)</th></tr>
+<tr><th>2</th><th>**O mais recomendado.** Faça a tarefa uma vez com o Claude, corrija como corrigiria um estagiário e no fim peça &quot;transforme esta sessão numa skill&quot;. Regra nova? Peça para atualizar a skill.</th><th>[`prompts/faca-uma-vez.txt`](prompts/faca-uma-vez.txt) · [`exemplos/seis-niveis/email-cliente-v1`](exemplos/seis-niveis/email-cliente-v1) → [`email-cliente-v2`](exemplos/seis-niveis/email-cliente-v2)</th></tr>
+<tr><th>3</th><th>Grave a tela fazendo a tarefa, falando o que faz e por quê (Win+G ou OBS, grátis). Entregue o vídeo, ou a transcrição com tempos, e peça a skill.</th><th>[`prompts/nivel3-grave-a-tela.txt`](prompts/nivel3-grave-a-tela.txt)</th></tr>
+<tr><th>4</th><th>Guarde o contexto uma vez, em skills pequenas: dados, marca, definições. As skills de trabalho citam essas peças, como LEGO: mudou o logo, muda num lugar só.</th><th>[`exemplos/seis-niveis/marca`](exemplos/seis-niveis/marca), [`definicoes`](exemplos/seis-niveis/definicoes), [`proposta-curta`](exemplos/seis-niveis/proposta-curta) · [`modelos/`](modelos)</th></tr>
+<tr><th>5</th><th>Use skills de outros: o formato é um padrão aberto ([agentskills.io](https://agentskills.io)) e costuma funcionar em várias ferramentas. Só de fonte de confiança, e peça ao Claude para revisar antes.</th><th>[`prompts/conferir-skill-de-fora.txt`](prompts/conferir-skill-de-fora.txt)</th></tr>
+<tr><th>6</th><th>Faça a poda de tempos em tempos. Corte os PASSOS (o &quot;como fazer&quot;, que o modelo novo faz sozinho) e guarde o que ele não tem como saber: seus dados, sua marca, suas definições e suas correções. Teste antes de cortar.</th><th>[`podar.py`](podar.py) + [`ab.py`](ab.py)</th></tr>
+</table>
+<p>Duas formas de rodar na sua skill (ele só lê, não muda nada).</p>
+<p>1. Peça ao seu agente: "rode o podar.py do kit Um Agente Só na minha skill <code><nome></code>".</p>
+<p>2. Ou rode você mesmo, entrando antes na pasta do kit. Troque <code><sua-skill></code> pelo nome da pasta da skill. No Codex, as skills ficam em <code>~/.codex/skills/</code>.</p>
+<pre>
+cd &lt;pasta do kit um-agente-so&gt; &amp;&amp; python3 podar.py ~/.claude/skills/&lt;sua-skill&gt;/SKILL.md
+</pre>
+<p>O <code>podar.py</code> só lê: separa, em cada <code>SKILL.md</code>, o que é passo (candidato a cortar) do que é contexto (guardar). Rodado na skill inchada de exemplo (<code>python3 podar.py exemplos/seis-niveis/relatorio-inchado/SKILL.md</code>, saída congelada em <a href="exemplos/seis-niveis/saida-podar.txt"><code>exemplos/seis-niveis/saida-podar.txt</code></a>):</p>
+<pre>
+podar.py — PASSO (como fazer) × GUARDAR (o que só você sabe)
+
+exemplos/seis-niveis/relatorio-inchado/SKILL.md  (skill: relatorio-semanal)
+  27 linhas de instrução lidas
+  PASSO (como fazer, candidato a cortar)   21  (78% de 27)
+  GUARDAR (o modelo não sabe)               6
+    correção 2 · definição 1 · marca 1 · dados 2
+  neutro (fora da conta)                    0
+
+  Passos:
+    L9   Primeiro, leia com atenção todo o material que eu colar.
+    L10  Depois, separe os pedidos por cliente.
+    L11  Organize as informações em ordem de importância.
+    L12  Pense passo a passo antes de escrever qualquer coisa.
+    L13  Identifique os pontos principais de cada pedido.
+    L14  Escreva um título claro no topo do relatório.
+    … e mais 15 (use --todos)
+
+  Guardar:
+    L31  [correção] Seja objetivo e evite enrolação.
+    L37  [dados] Os pedidos da semana estão em pedidos/semana.csv.
+    L38  [dados] Mande para a Marta (dona da loja), não para o cai…
+    L39  [definição] &quot;Pedido parado&quot; significa sem resposta do cli…
+    L40  [correção] Nunca mostre o valor que cada cliente deve; só…
+    L41  [marca] Cores do gráfico: verde #0E7C66 para pago, cinza …
+
+Recomendação: não corte no escuro. Rode a mesma tarefa com e sem
+a skill (python3 ab.py &quot;&lt;tarefa&gt;&quot; --pasta &lt;projeto&gt;) e compare.
+Saiu igual ou melhor sem os passos? Corte os passos e guarde os
+dados, a marca, as definições e as correções.
+</pre>
+<p><code>neutro (fora da conta)</code> são as frases que não batem com nenhuma regra; elas não entram na porcentagem. No comando do ab.py, troque <code><projeto></code> pela pasta onde você trabalha com o agente.</p>
+<p>A palavra final é do teste: rode a mesma tarefa com e sem a skill no <code>ab.py</code>. Saiu igual ou melhor sem os passos, corte os passos.</p>
+<p>Limite: as listas de palavras do <code>podar.py</code> são em português, para skill escrita em frases. Rodado nas 70 skills de <code>~/.claude/skills</code> desta máquina (27/11/2026), terminou sem erro, mas em skill em inglês ou cheia de código a maior parte das linhas cai em dados (qualquer número, caminho ou nome) ou em neutro. Ali ele serve só para achar os passos óbvios.</p>
+<h2>A prova (máquina do ARCKHÉ AI, 26/11/2026)</h2>
+<table>
+<tr><th>pastas de agente (CLAUDE.md/AGENTS.md)</th><th>**525**</th></tr>
+<tr><th>skills instaladas (nas pastas `~/.claude/skills`, `~/.agents/skills` e `~/.codex/skills`, 26/11/2026)</th><th>**119** (ferramenta 61, procedimento 28, artefato 26, banco 4)</th></tr>
+<tr><th>skills com descrição curta demais</th><th>**51**</th></tr>
+<tr><th>mesma regra repetida</th><th>em **65 a 73** pastas</th></tr>
+</table>
+<p>Teste A/B às cegas (notas de reunião, <code>claude-sonnet-5-5</code>): com skills 12,1 s e 160 palavras; sem nenhuma skill 10,6 s e 112 palavras. As duas entregaram quem faz o quê e o prazo, e a skill antiga (<code>ata-reuniao</code>) nem foi seguida. Detalhes em <a href="exemplos/prova-real.md"><code>exemplos/prova-real.md</code></a>.</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<p>Pré-requisitos: Python 3.8+ (só biblioteca padrão). Para o <code>ab.py</code>, o Claude Code instalado e logado (<code>claude</code>), pela assinatura.</p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-um-agente-so ~/um-agente-so
+cd ~/um-agente-so
+python3 mapa.py --raiz ~/projetos --md mapa.md     # só lê: agentes, skills e regras repetidas
+</pre>
+<p>Opções do <code>mapa.py</code>: <code>--raiz</code> (padrão <code>~</code>), <code>--profundidade</code> (padrão 3), <code>--md <arquivo></code>. Ele também lê as pastas de skills padrão (<code>~/.claude/skills</code>, <code>~/.agents/skills</code>, <code>~/.codex/skills</code>).</p>
+<p>Depois, o teste com e sem skills (usa o seu <code>claude</code> já logado, pela assinatura):</p>
+<pre>
+python3 ab.py &quot;a tarefa que você faz toda semana&quot; --pasta ~/seu-projeto
+python3 ab.py --chave resultado-ab                 # só depois de escolher a melhor
+</pre>
+<p>Opções do <code>ab.py</code>: <code>--tarefa-arquivo</code>, <code>--pasta</code>, <code>--saida</code> (padrão <code>resultado-ab</code>), <code>--modelo</code>, <code>--teto</code> (segundos por rodada, padrão 600), <code>--semente</code>, <code>--chave <pasta></code>.</p>
+<p>Para ver o que podar numa skill (só lê, não altera nada):</p>
+<pre>
+python3 podar.py ~/.claude/skills/minha-skill/SKILL.md
+python3 podar.py ~/.claude/skills --json          # todas as skills da pasta, em JSON
+</pre>
+<p>Opções do <code>podar.py</code>: um ou mais <code>SKILL.md</code> ou pastas, <code>--json</code>, <code>--max <n></code> (trechos por lista, padrão 6), <code>--todos</code>.</p>
+<h3>O que tem aqui</h3>
+<table>
+<tr><th>arquivo</th><th>o quê</th></tr>
+<tr><th>`mapa.py`</th><th>conta as pastas com CLAUDE.md/AGENTS.md (seus &quot;agentes&quot;), lista as skills por tipo, acha descrições curtas demais e regras repetidas entre pastas. Só leitura, sem IA e sem internet</th></tr>
+<tr><th>`podar.py`</th><th>lê um ou mais `SKILL.md` e separa PASSO (o &quot;como fazer&quot;, candidato a cortar) de GUARDAR (dados, marca, definições, correções). Só leitura, sem IA e sem internet. A heurística está explicada no topo do arquivo</th></tr>
+<tr><th>`ab.py`</th><th>roda a mesma tarefa com as suas skills e com `--disable-slash-commands` (nenhuma skill), sorteia A/B e guarda a chave à parte</th></tr>
+<tr><th>`modelos/`</th><th>os 4 tipos de skill: procedimento, banco (aponta para os seus dados), artefato (marca e layout) e definição (uma frase)</th></tr>
+<tr><th>`prompts/juntar-agentes.txt`</th><th>plano para trocar várias pastas de agente por um agente principal + skills (não apaga nada)</th></tr>
+<tr><th>`prompts/nivel1-peca-ao-claude.txt`</th><th>nível 1: peça a skill ao skill-creator anexando 2 ou 3 exemplos seus</th></tr>
+<tr><th>`prompts/nivel3-grave-a-tela.txt`</th><th>nível 3: grave a tela fazendo a tarefa, narrando o porquê, e entregue ao Claude</th></tr>
+<tr><th>`prompts/faca-uma-vez.txt`</th><th>faça a tarefa uma vez com o Claude e transforme a sessão em skill com o skill-creator</th></tr>
+<tr><th>`prompts/conferir-skill-de-fora.txt`</th><th>antes de instalar skill de terceiros: o que ela faz, se acessa internet, senhas ou apaga arquivos</th></tr>
+<tr><th>`exemplos/seis-niveis/`</th><th>exemplos dos níveis: e-mail v1 → v2 (correções acumuladas), marca + definições + proposta que cita as duas (LEGO), uma skill inchada e a saída do `podar.py`</th></tr>
+<tr><th>`exemplos/prova-real.md`</th><th>o kit rodado na máquina do ARCKHÉ AI: 525 pastas de agente, 119 skills instaladas nas pastas `~/.claude/skills`, `~/.agents/skills` e `~/.codex/skills`, regra repetida em 73 pastas, teste A/B</th></tr>
+<tr><th>`guia/`</th><th>o guia PT/EN/ES (GitHub Pages)</th></tr>
+</table>
+<h3>Testes</h3>
+<pre>
+python3 -m unittest discover -s tests
+</pre>
+<h2>O processo, do início ao fim</h2>
+<p>1. 🧠 Você abre o Claude Code ou o Codex e cola o pedido acima.</p>
+<p>2. 🤖 A IA baixa o kit: <code>git clone https://github.com/linnoff88-dev/arckhe-um-agente-so ~/um-agente-so</code>.</p>
+<p>3. ⚙️ Mapa (só leitura): <code>python3 mapa.py --raiz ~/projetos --md mapa.md</code>.</p>
+<p>4. 🤖 A IA lê o <code>mapa.md</code> e segue <code>prompts/juntar-agentes.txt</code>: grupos, skills propostas, regras que viram uma linha global.</p>
+<p>5. 🧠 Você aprova (ou corta) o plano. Nada é apagado nem movido antes disso.</p>
+<p>6. 🧠🤖 Tarefa nova vira skill: <code>prompts/faca-uma-vez.txt</code> + Skill Creator; os <code>modelos/</code> servem de ponto de partida.</p>
+<p>7. ⚙️ Teste às cegas de uma tarefa: <code>python3 ab.py "<tarefa>" --pasta <projeto></code> (duas respostas pela assinatura).</p>
+<p>8. 🧠 Você lê A e B, escolhe e anota o porquê; só depois <code>python3 ab.py --chave resultado-ab</code>.</p>
+<p>9. ⚙️ Poda (só leitura): <code>python3 podar.py <pasta-de-skills></code> aponta os passos que o modelo novo pode já fazer sozinho.</p>
+<p>10. 🧠 Skill que empata ou perde no <code>ab.py</code>: corte os passos e guarde dados, marca, definições e correções; ou tire a skill. Repita de tempos em tempos, a cada modelo novo.</p>
+<h2>Baseado em (Anthropic)</h2>
+<ul>
+<li>Palestra da Anthropic "Don't Build Agents, Build Skills Instead" (Barry Zhang e Mahesh Murag, AI Engineer Code Summit 2025): https://www.ai.engineer/talks/agent-skills</li>
+<li>Anthropic, "Equipping agents for the real world with Agent Skills": https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</li>
+<li>Anthropic, padrão aberto doado à Agentic AI Foundation: https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</li>
+<li>Anthropic, "The new rules of context engineering for Claude 5 generation models": https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models</li>
+</ul>
+<p>Kit do ARCKHÉ AI, não oficial da Anthropic.</p>
+<h2>Kits irmãos</h2>
+<ul>
+<li><a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/">Ensine Uma Vez</a>: de conversa que deu certo a procedimento que a IA repete.</li>
+<li><a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/">Auditar Skills</a>: confere cada skill contra 46 regras.</li>
+<li><a href="https://github.com/linnoff88-dev/jogue-fora-skills">Jogue fora os seus skills</a>: faxina das skills que não ganham mais a vaga.</li>
+</ul>
+<p>Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-um-agente-so</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so">arckhe-um-agente-so</a></div>
+</body>
+</html>

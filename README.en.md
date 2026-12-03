@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![One Agent Only](guia/assets/banner-en.jpg)](https://inematds.github.io/um-agente-so/guia/en/)
+[![One Agent Only](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ One Agent Only is an open kit for people who use Claude Code (or Codex) and have
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/um-agente-so/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/en/**
 
 🎬 Video: [Watch on YouTube](https://www.youtube.com/watch?v=s2ve490BUl8)
 
@@ -19,7 +19,7 @@ Full guide (landing + step by step): **https://inematds.github.io/um-agente-so/g
 Open Claude Code or Codex and paste:
 
 ```text
-Read the "One Agent Only" kit at https://github.com/inematds/um-agente-so (README, prompts/ and modelos/).
+Read the "One Agent Only" kit at https://github.com/linnoff88-dev/arckhe-um-agente-so (README, prompts/ and modelos/).
 I want to work with ONE main agent and many skills, instead of one agent folder per task.
 1. Download the kit and run mapa.py over my project folders (it only reads). Tell me in plain
    language: how many agent folders (CLAUDE.md/AGENTS.md) I have, how many skills and of what type,
@@ -31,7 +31,7 @@ I want to work with ONE main agent and many skills, instead of one agent folder 
    responses from my Claude subscription.
 ```
 
-There is no online version: the map needs to look at the folders on your computer. To download the files: [kit ZIP](https://github.com/inematds/um-agente-so/archive/refs/heads/main.zip).
+There is no online version: the map needs to look at the folders on your computer. To download the files: [kit ZIP](https://github.com/linnoff88-dev/arckhe-um-agente-so/archive/refs/heads/main.zip).
 
 ## The 4 ideas, in order
 
@@ -105,7 +105,7 @@ The test has the final word: run the same task with and without the skill in `ab
 
 Limit: the word lists in `podar.py` are in Portuguese, for skills written in sentences. Run on the 70 skills in `~/.claude/skills` on this machine (27/11/2026), it finished without errors, but in skills written in English or full of code, most lines fall into data (any number, path or name) or neutral. There it only helps find the obvious steps.
 
-## The proof (INEMA machine, 26/11/2026)
+## The proof (ARCKHÉ AI machine, 26/11/2026)
 
 | | |
 |---|---|
@@ -123,7 +123,7 @@ Blind A/B test (meeting notes, `claude-sonnet-5-5`): with skills 12.1 s and 160 
 Prerequisites: Python 3.8+ (standard library only). For `ab.py`, Claude Code installed and logged in (`claude`), through the subscription.
 
 ```bash
-git clone https://github.com/inematds/um-agente-so ~/um-agente-so
+git clone https://github.com/linnoff88-dev/arckhe-um-agente-so ~/um-agente-so
 cd ~/um-agente-so
 python3 mapa.py --raiz ~/projetos --md mapa.md     # read-only: agents, skills and repeated rules
 ```
@@ -162,7 +162,7 @@ python3 podar.py ~/.claude/skills --json          # all skills in the folder, as
 | `prompts/faca-uma-vez.txt` (in Portuguese) | do the task once with Claude and turn the session into a skill with skill-creator |
 | `prompts/conferir-skill-de-fora.txt` (in Portuguese) | before installing a third-party skill: what it does, whether it accesses the internet or passwords, or deletes files |
 | `exemplos/seis-niveis/` | examples of the levels: email v1 → v2 (accumulated corrections), brand + definitions + a proposal that cites both (LEGO), a bloated skill, and the output of `podar.py` |
-| `exemplos/prova-real.md` (in Portuguese) | the kit run on the INEMA machine: 525 agent folders, 119 skills installed in the folders `~/.claude/skills`, `~/.agents/skills` and `~/.codex/skills`, a rule repeated in 73 folders, A/B test |
+| `exemplos/prova-real.md` (in Portuguese) | the kit run on the ARCKHÉ AI machine: 525 agent folders, 119 skills installed in the folders `~/.claude/skills`, `~/.agents/skills` and `~/.codex/skills`, a rule repeated in 73 folders, A/B test |
 | `guia/` | the PT/EN/ES guide (GitHub Pages) |
 
 ### Tests
@@ -174,7 +174,7 @@ python3 -m unittest discover -s tests
 ## The process, start to finish
 
 1. 🧠 You open Claude Code or Codex and paste the request above.
-2. 🤖 The AI downloads the kit: `git clone https://github.com/inematds/um-agente-so ~/um-agente-so`.
+2. 🤖 The AI downloads the kit: `git clone https://github.com/linnoff88-dev/arckhe-um-agente-so ~/um-agente-so`.
 3. ⚙️ Map (read-only): `python3 mapa.py --raiz ~/projetos --md mapa.md`.
 4. 🤖 The AI reads `mapa.md` and follows `prompts/juntar-agentes.txt`: groups, proposed skills, rules that become one global line.
 5. 🧠 You approve (or cut) the plan. Nothing is deleted or moved before that.
@@ -191,12 +191,12 @@ python3 -m unittest discover -s tests
 - Anthropic, open standard donated to the Agentic AI Foundation: https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 - Anthropic, "The new rules of context engineering for Claude 5 generation models": https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models
 
-An INEMA kit, not official from Anthropic.
+An ARCKHÉ AI kit, not official from Anthropic.
 
 ## Sibling kits
 
-- [Ensine Uma Vez](https://inematds.github.io/ensine-uma-vez/guia/) (in Portuguese): from a conversation that worked to a procedure the AI repeats.
-- [Auditar Skills](https://inematds.github.io/auditar-skills/guia/) (in Portuguese): checks each skill against 46 rules.
-- [Jogue fora os seus skills](https://github.com/inematds/jogue-fora-skills) (in Portuguese): cleanup of the skills that no longer earn their place.
+- [Ensine Uma Vez](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/) (in Portuguese): from a conversation that worked to a procedure the AI repeats.
+- [Auditar Skills](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/) (in Portuguese): checks each skill against 46 rules.
+- [Jogue fora os seus skills](https://github.com/linnoff88-dev/jogue-fora-skills) (in Portuguese): cleanup of the skills that no longer earn their place.
 
-Free projects and courses: https://inema.club
+Free projects and courses: https://linnoff88-dev.github.io/arckhe-um-agente-so

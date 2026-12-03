@@ -1,4 +1,4 @@
-# Prova real (máquina do INEMA, 26/11/2026)
+# Prova real (máquina do ARCKHÉ AI, 26/11/2026)
 
 ## 1. Mapa — quantos "agentes" a gente criou
 

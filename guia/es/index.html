@@ -4,33 +4,34 @@
 -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Un Solo Agente — enseñas una vez, el agente lo guarda en una skill</title>
-<meta name="description" content="Kit gratis de INEMA para quien usa Claude Code o Codex y creó un agente por tarea. Cuenta tus agentes, te ayuda a convertir cada tarea en skill y prueba a ciegas si la skill todavía ayuda. Un agente general y muchas skills, como recomienda Anthropic.">
+<meta name="description" content="Kit gratis de ARCKHÉ AI para quien usa Claude Code o Codex y creó un agente por tarea. Cuenta tus agentes, te ayuda a convertir cada tarea en skill y prueba a ciegas si la skill todavía ayuda. Un agente general y muchas skills, como recomienda Anthropic.">
 <meta property="og:title" content="Un Solo Agente — un agente general y muchas skills">
-<meta property="og:description" content="Enseñas una vez. El agente lo guarda en una skill. Toda tarea lo aprovecha. Kit gratis en inema.club, directo en internet.">
-<meta property="og:image" content="https://inematds.github.io/um-agente-so/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/um-agente-so/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/um-agente-so/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/um-agente-so/guia/es/">
+<meta property="og:description" content="Enseñas una vez. El agente lo guarda en una skill. Toda tarea lo aprovecha. Kit gratis en https://linnoff88-dev.github.io/arckhe-um-agente-so, directo en internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --bad:#F0918A; --nd:#1b1b24; --ndon:#2a2410;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --bad:#F0918A; --nd:#1b1b24; --ndon:#2a2410;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
-    --txt:#1a1a22; --mut:#5b5b68; --amb-t:#1a1a22; --amb:#a16207;
-    --link:#854d0e; --foco:#1a1a22; --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --bad:#A83426; --nd:#ffffff; --ndon:#FEF9C3;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68; --amb-t:#1a1a22; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#1a1a22; --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --bad:#A83426; --nd:#ffffff; --ndon:#6C67BD;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -52,7 +53,7 @@
   .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut);font-weight:600}
   .menu a:hover{color:var(--txt)}
@@ -67,12 +68,12 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:14px}
   .marcao .forte{font:800 clamp(1.8rem,3.6vw,2.5rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--txt)}
   .marcao .forte b{font-weight:800;color:var(--amb-t)}
-  body.light .marcao .forte b{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .1em}
+  body.light .marcao .forte b{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .1em}
   .marcao .esp{font:800 clamp(.85rem,1.3vw,.95rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .manchete{display:block;font-size:clamp(1.9rem,3.4vw,2.45rem);font-weight:800;line-height:1.06}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.04rem,1.4vw,1.14rem);line-height:1.55;margin-top:16px;max-width:36em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -157,8 +158,8 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
 
   /* questões importantes */
@@ -226,7 +227,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -259,9 +260,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-um-agente-so" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-um-agente-so" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Secciones">
     <a href="#jeitos">3 partes</a><a href="#importantes">Dudas</a><a href="#comecar">En la práctica</a><a href="#video">Video</a><a href="#prova">Medido</a><a href="#niveis">6 niveles</a>
@@ -282,7 +283,7 @@
     </h1>
     <p class="lead">Creaste un agente para cada tarea y ahora corriges la misma regla en todos. Pega un pedido en tu IA: el kit cuenta tus agentes, te ayuda a convertir cada tarea en skill (una carpeta de instrucciones que el agente abre cuando la necesita) y prueba a ciegas si todavía ayuda. Al final, un solo agente, que aprende de una vez.</p>
   </div>
-  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Un Solo Agente: deja de crear un agente por tarea. Un agente general y muchas skills, como recomienda Anthropic" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="Un Solo Agente: deja de crear un agente por tarea. Un agente general y muchas skills, como recomienda Anthropic" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar el pedido y empezar
@@ -336,7 +337,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="Un Solo Agente: un agente general y muchas skills. El modelo es el procesador, el agente es el sistema, las skills son las aplicaciones" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="Un Solo Agente: un agente general y muchas skills. El modelo es el procesador, el agente es el sistema, las skills son las aplicaciones" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Cómo funciona</p>
   <h2>Del pedido pegado al agente único, en 4 pasos</h2>
@@ -551,7 +552,7 @@
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Juntar los agentes solo.</strong><span>Muestra el mapa y la IA propone un plan, que solo avanza con tu sí.</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Probar todo con una sola prueba.</strong><span>La prueba mide una tarea a la vez. Un empate en una tarea no demuestra que la skill sea inútil en todas.</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Pruebas gratis.</strong><span>Cada tarea probada gasta dos respuestas de tu suscripción de Claude. El mapa no gasta nada.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Ser oficial de Anthropic.</strong><span>El kit es de INEMA. Las fuentes citadas son públicas; los números los medimos nosotros.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Ser oficial de Anthropic.</strong><span>El kit es de ARCKHÉ AI. Las fuentes citadas son públicas; los números los medimos nosotros.</span></div></li>
       </ul>
     </div>
   </div>
@@ -572,7 +573,7 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el kit "Un Solo Agente" en https://github.com/inematds/um-agente-so (README, prompts/ y modelos/).
+<pre id="pedidoTxt">Lee el kit "Un Solo Agente" en https://github.com/linnoff88-dev/arckhe-um-agente-so (README, prompts/ y modelos/).
 Quiero trabajar con UN agente principal y muchas skills, en vez de una carpeta de agente por tarea.
 1. Descarga el kit y ejecuta mapa.py sobre mis carpetas de proyectos (solo lee). Dime en lenguaje
    sencillo: cuántas carpetas de agente (CLAUDE.md/AGENTS.md) tengo, cuántas skills y de qué tipo,
@@ -585,9 +586,9 @@ Quiero trabajar con UN agente principal y muchas skills, en vez de una carpeta d
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>¿Solo quieres entender, sin instalar?</h3><p class="mut">Mira las tres animaciones de arriba y el video. No hay versión en línea: el mapa necesita revisar las carpetas de tu computadora. Los modelos de skill están en <a href="https://github.com/inematds/um-agente-so" target="_blank" rel="noopener">GitHub</a>.</p></div>
-    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: el kit es una carpeta pequeña, y el pedido ya le indica a la IA que lo descargue. Si quieres los archivos, <a href="https://github.com/inematds/um-agente-so/archive/refs/heads/main.zip">descarga el ZIP del kit</a>.</p></div>
-    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos, las opciones y las pruebas están en la <a href="https://github.com/inematds/um-agente-so/blob/main/README.es.md#instalación-técnica" target="_blank" rel="noopener">instalación técnica del README</a>.</p></div>
+    <div class="bloco"><h3>¿Solo quieres entender, sin instalar?</h3><p class="mut">Mira las tres animaciones de arriba y el video. No hay versión en línea: el mapa necesita revisar las carpetas de tu computadora. Los modelos de skill están en <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so" target="_blank" rel="noopener">GitHub</a>.</p></div>
+    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: el kit es una carpeta pequeña, y el pedido ya le indica a la IA que lo descargue. Si quieres los archivos, <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/archive/refs/heads/main.zip">descarga el ZIP del kit</a>.</p></div>
+    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos, las opciones y las pruebas están en la <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/README.es.md#instalación-técnica" target="_blank" rel="noopener">instalación técnica del README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -605,7 +606,7 @@ Quiero trabajar con UN agente principal y muchas skills, en vez de una carpeta d
 <!-- ========== MEDIDO ========== -->
 <section id="prova"><div class="wrap">
   <p class="kicker">Medido</p>
-  <h2>Ejecutamos el kit en la máquina de INEMA</h2>
+  <h2>Ejecutamos el kit en la máquina de ARCKHÉ AI</h2>
   <p class="sub">Antes de pedirte que lo hagas, lo hicimos. Números de nuestras carpetas al 26/11/2026.</p>
   <div class="numeros">
     <div class="numero"><b>525</b><span>carpetas de agente, cada una con sus instrucciones, para mantener una por una.</span></div>
@@ -626,7 +627,7 @@ Quiero trabajar con UN agente principal y muchas skills, en vez de una carpeta d
     </tbody>
   </table>
   </div>
-  <p class="sub">Empate, según nuestra lectura de las dos respuestas (una ronda, 26/11/2026), y la skill antigua ni siquiera se siguió: candidata a salir o a reescribirse. Las dos respuestas completas están en <a href="https://github.com/inematds/um-agente-so/tree/main/exemplos" target="_blank" rel="noopener">GitHub, en exemplos/</a>.</p>
+  <p class="sub">Empate, según nuestra lectura de las dos respuestas (una ronda, 26/11/2026), y la skill antigua ni siquiera se siguió: candidata a salir o a reescribirse. Las dos respuestas completas están en <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos" target="_blank" rel="noopener">GitHub, en exemplos/</a>.</p>
 </div></section>
 
 <!-- ========== OS 6 NÍVEIS ========== -->
@@ -638,12 +639,12 @@ Quiero trabajar con UN agente principal y muchas skills, en vez de una carpeta d
   <table class="tabela">
     <thead><tr><th>Nivel</th><th>Qué haces tú</th><th>En el kit</th></tr></thead>
     <tbody>
-      <tr><th>1. Pídeselo a Claude</th><td>Pide la skill a skill-creator, la skill oficial de Anthropic para crear skills, y adjunta 2 o 3 ejemplos tuyos que hayan salido bien. En las instrucciones generales, agrega una línea: "usa siempre skill-creator cuando te pida una skill". Si no está instalada, pídele a Claude que la instale desde el repositorio oficial de skills de Anthropic (github.com/anthropics/skills).</td><td><a href="https://github.com/inematds/um-agente-so/blob/main/prompts/nivel1-peca-ao-claude.txt" target="_blank" rel="noopener">prompts/nivel1-peca-ao-claude.txt</a></td></tr>
-      <tr><th>2. Hazlo una vez</th><td>Haz la tarea una vez con Claude y corrígelo como corregirías a un practicante. Al final, pide: "convierte esta sesión en una skill". ¿Apareció una regla nueva? Pide que actualice la skill.</td><td><a href="https://github.com/inematds/um-agente-so/blob/main/prompts/faca-uma-vez.txt" target="_blank" rel="noopener">prompts/faca-uma-vez.txt</a> · e-mail v1 → v2 en <a href="https://github.com/inematds/um-agente-so/tree/main/exemplos/seis-niveis" target="_blank" rel="noopener">exemplos/seis-niveis</a></td></tr>
-      <tr><th>3. Graba la pantalla</th><td>Graba la pantalla mientras haces la tarea y di en voz alta qué haces y por qué. Win+G en Windows u OBS, los dos gratis. Entrega el video, o la transcripción con los tiempos, y pide la skill.</td><td><a href="https://github.com/inematds/um-agente-so/blob/main/prompts/nivel3-grave-a-tela.txt" target="_blank" rel="noopener">prompts/nivel3-grave-a-tela.txt</a></td></tr>
-      <tr><th>4. Piezas de LEGO</th><td>Guarda una sola vez, en skills pequeñas, tus datos, tu marca y tus definiciones (qué es un "cliente prioritario" para ti). Las skills de trabajo usan esas piezas: si cambia el logo, lo cambias en un solo lugar.</td><td><a href="https://github.com/inematds/um-agente-so/tree/main/exemplos/seis-niveis/marca" target="_blank" rel="noopener">marca</a>, <a href="https://github.com/inematds/um-agente-so/tree/main/exemplos/seis-niveis/definicoes" target="_blank" rel="noopener">definicoes</a> y <a href="https://github.com/inematds/um-agente-so/tree/main/exemplos/seis-niveis/proposta-curta" target="_blank" rel="noopener">proposta-curta</a> en <a href="https://github.com/inematds/um-agente-so/tree/main/exemplos/seis-niveis" target="_blank" rel="noopener">exemplos/seis-niveis</a></td></tr>
-      <tr><th>5. Skills de otros</th><td>El formato es un estándar abierto (<a href="https://agentskills.io" target="_blank" rel="noopener">agentskills.io</a>) y suele funcionar en varias herramientas. Instala solo desde fuentes de confianza y antes pide a Claude que revise la skill: puede traer un programa.</td><td><a href="https://github.com/inematds/um-agente-so/blob/main/prompts/conferir-skill-de-fora.txt" target="_blank" rel="noopener">prompts/conferir-skill-de-fora.txt</a></td></tr>
-      <tr><th>6. Poda</th><td>Cada cierto tiempo, corta los pasos, ese "cómo hacerlo" que el modelo nuevo ya hace solo. Conserva lo que no tiene forma de saber: tus datos, tu marca, tus definiciones y tus correcciones. Prueba antes de cortar.</td><td><a href="https://github.com/inematds/um-agente-so/blob/main/podar.py" target="_blank" rel="noopener">podar.py</a> + <a href="https://github.com/inematds/um-agente-so/blob/main/ab.py" target="_blank" rel="noopener">ab.py</a></td></tr>
+      <tr><th>1. Pídeselo a Claude</th><td>Pide la skill a skill-creator, la skill oficial de Anthropic para crear skills, y adjunta 2 o 3 ejemplos tuyos que hayan salido bien. En las instrucciones generales, agrega una línea: "usa siempre skill-creator cuando te pida una skill". Si no está instalada, pídele a Claude que la instale desde el repositorio oficial de skills de Anthropic (github.com/anthropics/skills).</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/prompts/nivel1-peca-ao-claude.txt" target="_blank" rel="noopener">prompts/nivel1-peca-ao-claude.txt</a></td></tr>
+      <tr><th>2. Hazlo una vez</th><td>Haz la tarea una vez con Claude y corrígelo como corregirías a un practicante. Al final, pide: "convierte esta sesión en una skill". ¿Apareció una regla nueva? Pide que actualice la skill.</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/prompts/faca-uma-vez.txt" target="_blank" rel="noopener">prompts/faca-uma-vez.txt</a> · e-mail v1 → v2 en <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos/seis-niveis" target="_blank" rel="noopener">exemplos/seis-niveis</a></td></tr>
+      <tr><th>3. Graba la pantalla</th><td>Graba la pantalla mientras haces la tarea y di en voz alta qué haces y por qué. Win+G en Windows u OBS, los dos gratis. Entrega el video, o la transcripción con los tiempos, y pide la skill.</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/prompts/nivel3-grave-a-tela.txt" target="_blank" rel="noopener">prompts/nivel3-grave-a-tela.txt</a></td></tr>
+      <tr><th>4. Piezas de LEGO</th><td>Guarda una sola vez, en skills pequeñas, tus datos, tu marca y tus definiciones (qué es un "cliente prioritario" para ti). Las skills de trabajo usan esas piezas: si cambia el logo, lo cambias en un solo lugar.</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos/seis-niveis/marca" target="_blank" rel="noopener">marca</a>, <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos/seis-niveis/definicoes" target="_blank" rel="noopener">definicoes</a> y <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos/seis-niveis/proposta-curta" target="_blank" rel="noopener">proposta-curta</a> en <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/tree/main/exemplos/seis-niveis" target="_blank" rel="noopener">exemplos/seis-niveis</a></td></tr>
+      <tr><th>5. Skills de otros</th><td>El formato es un estándar abierto (<a href="https://agentskills.io" target="_blank" rel="noopener">agentskills.io</a>) y suele funcionar en varias herramientas. Instala solo desde fuentes de confianza y antes pide a Claude que revise la skill: puede traer un programa.</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/prompts/conferir-skill-de-fora.txt" target="_blank" rel="noopener">prompts/conferir-skill-de-fora.txt</a></td></tr>
+      <tr><th>6. Poda</th><td>Cada cierto tiempo, corta los pasos, ese "cómo hacerlo" que el modelo nuevo ya hace solo. Conserva lo que no tiene forma de saber: tus datos, tu marca, tus definiciones y tus correcciones. Prueba antes de cortar.</td><td><a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/podar.py" target="_blank" rel="noopener">podar.py</a> + <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so/blob/main/ab.py" target="_blank" rel="noopener">ab.py</a></td></tr>
     </tbody>
   </table>
   </div>
@@ -706,14 +707,14 @@ dados, a marca, as definições e as correções.</pre>
     <details><summary>¿Necesito saber programar?</summary><p>No. Pegas el pedido y la IA hace el mapa y el plan contigo.</p></details>
     <details><summary>¿Cuánto cuesta?</summary><p>El kit es gratis. El mapa no usa IA. La prueba a ciegas gasta dos respuestas de tu suscripción de Claude por cada tarea probada.</p></details>
     <details><summary>¿Debo borrar todas mis skills?</summary><p>No. Prueba una tarea a la vez. Si la skill gana, se queda. Si empata o pierde, reescríbela o quítala.</p></details>
-    <details><summary>Y después de juntar, ¿cómo cuido las skills?</summary><p>Hay kits hermanos, también gratis: <a href="https://inematds.github.io/ensine-uma-vez/guia/" target="_blank" rel="noopener">Ensine Uma Vez</a> (una conversación que salió bien se convierte en procedimiento), <a href="https://inematds.github.io/auditar-skills/guia/" target="_blank" rel="noopener">Auditar Skills</a> (revisa cada skill contra 46 reglas) y <a href="https://github.com/inematds/jogue-fora-skills" target="_blank" rel="noopener">Jogue fora os seus skills</a> (limpieza de las que ya no se ganan su lugar).</p></details>
+    <details><summary>Y después de juntar, ¿cómo cuido las skills?</summary><p>Hay kits hermanos, también gratis: <a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/" target="_blank" rel="noopener">Ensine Uma Vez</a> (una conversación que salió bien se convierte en procedimiento), <a href="https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/" target="_blank" rel="noopener">Auditar Skills</a> (revisa cada skill contra 46 reglas) y <a href="https://github.com/linnoff88-dev/jogue-fora-skills" target="_blank" rel="noopener">Jogue fora os seus skills</a> (limpieza de las que ya no se ganan su lugar).</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Y tú: ¿cuántos agentes creaste ya, y cuántos todavía recuerdan la última corrección que hiciste?</h2>
-  <p>Cuéntalos y mira otros kits gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <p>Cuéntalos y mira otros kits gratis en <a href="https://linnoff88-dev.github.io/arckhe-um-agente-so" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-um-agente-so</a>, directo en internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir al pedido</a></div>
 </div></section>
 
@@ -721,9 +722,9 @@ dados, a marca, as definições e as correções.</pre>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Un Solo Agente · kit de INEMA, no oficial de Anthropic</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/um-agente-so" target="_blank" rel="noopener">GitHub</a>
+    <span>Un Solo Agente · kit de ARCKHÉ AI, no oficial de Anthropic</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-um-agente-so" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-um-agente-so" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
