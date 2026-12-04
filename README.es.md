@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Un Solo Agente](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/es/)
+[![Un Solo Agente](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/)](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/es/)
 
 ## Qué es
 
@@ -197,6 +197,6 @@ Kit de ARCKHÉ AI, no oficial de Anthropic.
 
 - [Ensine Uma Vez](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/): de una conversación que salió bien a un procedimiento que la IA repite.
 - [Auditar Skills](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/): revisa cada skill según 46 reglas.
-- [Jogue fora os seus skills](https://github.com/linnoff88-dev/jogue-fora-skills) (en portugués): limpieza de las skills que ya no se ganan su sitio.
+- [Jogue fora os seus skills](https://github.com/linnoff88-dev/arckhe-jogue-fora-skills) (en portugués): limpieza de las skills que ya no se ganan su sitio.
 
 Proyectos y cursos gratuitos: https://linnoff88-dev.github.io/arckhe-um-agente-so
