@@ -199,4 +199,4 @@ An ARCKHÉ AI kit, not official from Anthropic.
 - [Auditar Skills](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/) (in Portuguese): checks each skill against 46 rules.
 - [Jogue fora os seus skills](https://github.com/linnoff88-dev/arckhe-jogue-fora-skills) (in Portuguese): cleanup of the skills that no longer earn their place.
 
-Free projects and courses: https://linnoff88-dev.github.io/arckhe-um-agente-so
+Free projects and courses: https://linnoff88-dev.github.io/arckhe-um-agente-so/

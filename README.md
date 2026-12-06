@@ -197,4 +197,4 @@ Kit do ARCKHÉ AI, não oficial da Anthropic.
 - [Auditar Skills](https://linnoff88-dev.github.io/arckhe-um-agente-so/guia/): confere cada skill contra 46 regras.
 - [Jogue fora os seus skills](https://github.com/linnoff88-dev/arckhe-jogue-fora-skills): faxina das skills que não ganham mais a vaga.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-um-agente-so
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-um-agente-so/
